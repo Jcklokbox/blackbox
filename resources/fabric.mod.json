@@ -1,0 +1,8 @@
+{
+ "schemaVersion":1,"id":"babric_blackbox","name":"Babric BlackBox","version":"1.0.1",
+ "description":"Local, bounded Minecraft Beta crash breadcrumbs. No network, no automatic uploads.",
+ "environment":"client","license":"MIT",
+ "entrypoints":{"preLaunch":["blackbox.BB"]},
+ "mixins":["babric-blackbox.mixins.json"],
+ "depends":{"fabricloader":">=0.16.0","java":">=17","minecraft":"1.0.0-beta.7.3"}
+}
